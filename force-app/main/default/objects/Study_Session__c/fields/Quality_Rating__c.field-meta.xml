@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quality_Rating__c</fullName>
+    <label>Quality Rating (1-5)</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>1 - Poor</fullName><label>1 - Poor</label><default>false</default></value>
+            <value><fullName>2 - Fair</fullName><label>2 - Fair</label><default>false</default></value>
+            <value><fullName>3 - Good</fullName><label>3 - Good</label><default>true</default></value>
+            <value><fullName>4 - Very Good</fullName><label>4 - Very Good</label><default>false</default></value>
+            <value><fullName>5 - Excellent</fullName><label>5 - Excellent</label><default>false</default></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

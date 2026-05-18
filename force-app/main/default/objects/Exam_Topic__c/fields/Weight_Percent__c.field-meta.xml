@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Weight_Percent__c</fullName>
+    <label>Exam Weight (%)</label>
+    <type>Number</type>
+    <precision>5</precision>
+    <scale>1</scale>
+    <description>Official weight of this domain in the exam (e.g. 28 for Business Logic)</description>
+</CustomField>

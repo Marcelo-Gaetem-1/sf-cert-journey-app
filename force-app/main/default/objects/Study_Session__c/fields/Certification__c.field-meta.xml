@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Certification__c</fullName>
+    <label>Certification</label>
+    <type>MasterDetail</type>
+    <referenceTo>Certification__c</referenceTo>
+    <relationshipLabel>Study Sessions</relationshipLabel>
+    <relationshipName>Study_Sessions</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+    <description>Master-Detail — enables Roll-Up Summary on Certification__c and cascades delete</description>
+</CustomField>

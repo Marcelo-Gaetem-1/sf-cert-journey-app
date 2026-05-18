@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Study_Hours__c</fullName>
+    <label>Study Hours</label>
+    <type>Formula</type>
+    <formula>Total_Study_Minutes__c / 60</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <returnType>Number</returnType>
+    <precision>5</precision>
+    <scale>1</scale>
+</CustomField>

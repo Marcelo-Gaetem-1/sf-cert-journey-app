@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status__c</fullName>
+    <label>Status</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Planned</fullName><label>Planned</label><default>true</default></value>
+            <value><fullName>In Progress</fullName><label>In Progress</label><default>false</default></value>
+            <value><fullName>Scheduled</fullName><label>Scheduled</label><default>false</default></value>
+            <value><fullName>Passed</fullName><label>Passed</label><default>false</default></value>
+            <value><fullName>Failed</fullName><label>Failed</label><default>false</default></value>
+            <value><fullName>Expired</fullName><label>Expired</label><default>false</default></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

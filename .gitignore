@@ -1,0 +1,16 @@
+# Salesforce
+.sfdx/
+.localdevserver/
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# OS
+.DS_Store
+Thumbs.db
