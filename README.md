@@ -2,7 +2,7 @@
 
 > A Salesforce app built **while studying for the Platform App Builder exam** — each week adds a new layer that covers exactly one exam domain.
 
-Built by [Marcelo Gaete](https://www.linkedin.com/in/marcelo-gaete-492195190/) · Salesforce Consultant @ GFT Technologies
+Built by [Marcelo Gaete](https://www.linkedin.com/in/marcelo-gaete-492195190/) · Salesforce Technical Lead @ GFT Technologies
 
 ---
 
